@@ -82,4 +82,4 @@ Once they are in a Google Drive the cells can be ran in order from top to bottom
 1. The first cell will ask for permission to access your Google Drive, then automatically look for and pull the first dataset (Fakeddit).
 2. Cells when running for the first time will take longer due to having to download images and do url checks.
 3. No issues should occur- After running IV-B you will be prompted for a zip file that should be named 'personal_test.zip' and which follow the 'README_pset.txt' that will be provided in this repository. The zip will automatically be extracted and evaluated, outputting the results.
-4. Continue to run Part IV-C for the benchmark comparison conducted in the earlier cells, and to have a visualization of a few predictions. 
+4. Continue to run Part IV-C for the benchmark comparison conducted in the earlier cells, and Part V to have a visualization of a few correct and incorrect predictions
